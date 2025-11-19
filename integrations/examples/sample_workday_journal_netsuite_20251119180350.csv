@@ -1,0 +1,5 @@
+External ID,Subsidiary,Currency,Tran Date,Memo,Line ID,Account,Debit,Credit,Department,Class,Location,Entity,Worktag,Project
+PAYROLL-2025-11,North America,USD,11/15/2025,Base Salary - Alex Chen,1,5000,125000,0,,,San Francisco,WD-0001,Comp,
+PAYROLL-2025-11,North America,USD,11/15/2025,Base Salary - Alex Chen,2,2100,0,125000,,,San Francisco,WD-0001,Comp,
+PAYROLL-2025-11,North America,USD,11/15/2025,Bonus - Samira Patel,3,5200,15000,0,,,Austin,WD-0045,Bonus,
+PAYROLL-2025-11,North America,USD,11/15/2025,Bonus - Samira Patel,4,2100,0,15000,,,Austin,WD-0045,Bonus,

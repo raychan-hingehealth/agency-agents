@@ -1,0 +1,44 @@
+header:
+  External ID:
+    template: "{journal_id}-{payroll_period}"
+    required: true
+  Subsidiary:
+    column: subsidiary
+    default: "Parent Company"
+  Currency:
+    column: currency
+    default: "USD"
+  Tran Date:
+    column: posting_date
+    date_format_in: "%Y-%m-%d"
+    date_format_out: "%m/%d/%Y"
+  Memo:
+    template: "Payroll {payroll_period}"
+    default: "Payroll journal"
+line:
+  Line ID:
+    column: line_number
+  Account:
+    column: gl_account
+    required: true
+  Debit:
+    column: debit
+    default: "0"
+  Credit:
+    column: credit
+    default: "0"
+  Department:
+    column: cost_center
+  Class:
+    column: worktag
+  Location:
+    column: location
+  Entity:
+    column: worker_id
+  Line Memo:
+    template: "{pay_component} - {worker_name}"
+    fallback_column: line_memo
+  Worktag:
+    column: worktag
+  Project:
+    column: project_code
