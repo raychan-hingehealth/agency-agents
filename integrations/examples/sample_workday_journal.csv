@@ -1,0 +1,5 @@
+journal_id,payroll_period,subsidiary,currency,posting_date,journal_memo,line_number,gl_account,debit,credit,cost_center,worktag,location,worker_id,pay_component,worker_name,line_memo,project_code
+PAYROLL-2025-11,2025-11-15,North America,USD,2025-11-15,Payroll November 15,1,5000,125000,0,NA-HQ,Comp,San Francisco,WD-0001,Base Salary,Alex Chen,,PRJ-ACME
+PAYROLL-2025-11,2025-11-15,North America,USD,2025-11-15,Payroll November 15,2,2100,0,125000,NA-HQ,Comp,San Francisco,WD-0001,Base Salary,Alex Chen,,PRJ-ACME
+PAYROLL-2025-11,2025-11-15,North America,USD,2025-11-15,Payroll November 15,3,5200,15000,0,NA-ENG,Bonus,Austin,WD-0045,Bonus,Samira Patel,Q3 bonus,PRJ-ALPHA
+PAYROLL-2025-11,2025-11-15,North America,USD,2025-11-15,Payroll November 15,4,2100,0,15000,NA-ENG,Bonus,Austin,WD-0045,Bonus,Samira Patel,Q3 bonus,PRJ-ALPHA
